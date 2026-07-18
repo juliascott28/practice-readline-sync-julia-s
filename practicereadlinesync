@@ -1,0 +1,34 @@
+//greeting
+const readline = require('readline-sync')
+let greeting = readline.question('What is your name? ');
+console.log("Hello, " + greeting);  
+
+//question 1
+let question1 = readline.question('What is a string? ');
+console.log("A string is " + question1); 
+
+//question 2
+let question2 = readline.question('What is JavaScript auto type conversion called? ');
+if (question2 === 'implicit') {
+    console.log("Correct!");
+} else {
+    console.log("Incorrect.");
+}
+
+//question 3
+let question3 = readline.question('How does JavaScript view a string plus a number? ');
+console.log("JavaScript views a string plus a number as " + question3);
+
+//question 4
+let question4 = readline.question('Why should you use standardized variable names? ');
+console.log("You should use standardized variable names because " + question4);
+
+//question 5
+let question5 = readline.question('Tell me what output 5 + 3 produces: ');
+console.log("The output of 5 + 3 is " + question5);
+
+if (question5 === '8') {
+    console.log("Correct!");
+} else {
+    console.log("Incorrect.");
+}
